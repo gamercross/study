@@ -48,7 +48,7 @@ flowchart TB
 
 | Track | Repository | What it is | |
 |:---:|---|---|:---:|
-| Backend × Codyssey | [major-notes · 백엔드](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md) · [codyssey](https://github.com/gamercross/codyssey) | ⚙️ One course in four stages (Java · Spring Boot): classes fill the stages, the Codyssey All-in-One course gives the practice. The codyssey hub also keeps the Native course | practice repo: private |
+| Backend × Codyssey | [major-notes · 백엔드](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md) · [codyssey](https://github.com/gamercross/codyssey) | ⚙️ One course, four stages (Java · Spring Boot): classes + Codyssey practice | practice repo: private |
 | Math | [major-notes · 수학](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%88%98%ED%95%99.md) | ➗ Discrete math → probability & statistics → linear algebra, week by week | |
 | Principles book | [major-notes · 원리 책](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md) | 📖 Start from a line I built, dig into the principle underneath — 18 chapters | |
 | Certificates | — | 🏅 SQL, Linux, networking and data analysis certificates | planned |
