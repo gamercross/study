@@ -37,12 +37,20 @@
 
 <img src="./assets/part-ii.svg" width="100%" alt="Part II — Study Tracks" />
 
+**One direction:** become a backend developer who can build and run a service that answers from my own records, and explain it in my own words.
+
+```mermaid
+flowchart TB
+  A["University classes<br/>database · cloud · Java"] --> C["One course<br/>backend, four stages"]
+  B["Codyssey All-in-One<br/>hands-on missions"] --> C
+  C --> D["A running service<br/>I can explain"]
+```
+
 | Track | Repository | What it is | |
 |:---:|---|---|:---:|
-| Codyssey | [codyssey](https://github.com/gamercross/codyssey) | 🧭 Two Codyssey courses, All-in-One and Native — every mission in order | hub |
+| Backend × Codyssey | [major-notes · 백엔드](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md) · [codyssey](https://github.com/gamercross/codyssey) | ⚙️ One course, four stages (Java · Spring Boot): classes + Codyssey practice | practice repo: private |
 | Math | [major-notes · 수학](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%88%98%ED%95%99.md) | ➗ Discrete math → probability & statistics → linear algebra, week by week | |
 | Principles book | [major-notes · 원리 책](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md) | 📖 Start from a line I built, dig into the principle underneath — 18 chapters | |
-| Backend | [major-notes · 백엔드](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md) | ⚙️ Four stages of a backend course — Java · Spring Boot, filled by classes and my own work | practice repo: private |
 | Certificates | — | 🏅 SQL, Linux, networking and data analysis certificates | planned |
 
 <sub>Study-track notes live in the <code>공부과정/</code> folder of <a href="https://github.com/gamercross/major-notes">major-notes</a>.</sub>
