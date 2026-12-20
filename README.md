@@ -49,8 +49,9 @@ flowchart TB
 | Track | Repository | What it is | |
 |:---:|---|---|:---:|
 | Backend × Codyssey | [major-notes · 백엔드](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md) · [codyssey](https://github.com/gamercross/codyssey) | ⚙️ One course, four stages (Java · Spring Boot): classes + Codyssey practice | practice repo: private |
-| Math | [major-notes · 수학](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%88%98%ED%95%99.md) | ➗ Discrete math → probability & statistics → linear algebra, week by week | |
+| Math | [major-notes · 수학](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%88%98%ED%95%99.md) | ➗ Discrete math → probability & statistics → linear algebra → calculus & optimization | |
 | Principles book | [major-notes · 원리 책](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md) | 📖 Start from a line I built, dig into the principle underneath — 18 chapters | |
+| Working with AI | [major-notes · AI와 일하는 법](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/AI%EC%99%80_%EC%9D%BC%ED%95%98%EB%8A%94_%EB%B2%95/README.md) | 🤝 Small experiments on giving work to AI agents with fewer tokens — what I changed and what I measured | |
 | Certificates | — | 🏅 SQL, Linux, networking and data analysis certificates | planned |
 
 <sub>Study-track notes live in the <code>공부과정/</code> folder of <a href="https://github.com/gamercross/major-notes">major-notes</a>.</sub>
