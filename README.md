@@ -50,9 +50,10 @@ flowchart TB
 |:---:|---|---|:---:|
 | Backend × Codyssey | [major-notes · 백엔드](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EB%B0%B1%EC%97%94%EB%93%9C.md) · [codyssey](https://github.com/gamercross/codyssey) | ⚙️ One course, four stages (Java · Spring Boot): classes + Codyssey practice | practice repo: private |
 | Math | [major-notes · 수학](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%88%98%ED%95%99.md) | ➗ Discrete math → probability & statistics → linear algebra → calculus & optimization | |
-| Principles book | [major-notes · 원리 책](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md) | 📖 Start from a line I built, dig into the principle underneath — 18 chapters | |
+| Principles book | [major-notes · 원리 책](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/%EC%9B%90%EB%A6%AC%EC%B1%85/README.md) | 📖 Start from a line I built, dig into the principle underneath — 18 chapters planned, 3 written | |
 | Working with AI | [major-notes · AI와 일하는 법](https://github.com/gamercross/major-notes/blob/main/%EA%B3%B5%EB%B6%80%EA%B3%BC%EC%A0%95/AI%EC%99%80_%EC%9D%BC%ED%95%98%EB%8A%94_%EB%B2%95/README.md) | 🤝 Small experiments on giving work to AI agents with fewer tokens — what I changed and what I measured | |
 | Certificates | — | 🏅 SQL, Linux, networking and data analysis certificates | planned |
+| Toward graduation | [major-notes · 졸업까지](https://github.com/gamercross/major-notes/blob/main/%EC%A1%B8%EC%97%85%EA%B9%8C%EC%A7%80/README.md) | 🎓 School requirements, eight security areas and certificates — what is still missing, and when I plan to fill it | |
 
 <sub>Study-track notes live in the <code>공부과정/</code> folder of <a href="https://github.com/gamercross/major-notes">major-notes</a>.</sub>
 
@@ -65,9 +66,10 @@ flowchart TB
 | 2023-1 | 🌱 First semester of the major — Python, the web and how computers work | |
 | 2023 Summer | 🧱 Intensive C · C++ course — data structures by hand | |
 | 2023-2 – 2025 | ⏸️ A break from major courses | |
-| 2026 | 🧭 Codyssey All-in-One and Native — [the chronicle](https://github.com/gamercross/codyssey) | |
+| 2026 | 🧭 Codyssey All-in-One and Native — [the chronicle](https://github.com/gamercross/codyssey)<br />In All-in-One, also using AI, I built a Docker workshop, a Python quiz game, a small NPU simulator and a one-page site — [what I learned from each, with evidence](https://gamercross.github.io/en/study/codyssey-allinone/) | |
 | 2026-1 | 🗄️ How data is stored, moved and run — databases, networks, embedded | |
 | 2026-2 | ☁️ The ground code runs on — C++, Linux, AWS and software engineering with AI | |
+| **Now · Winter 2026** | 🧩 The Codyssey main course is under way. Discrete math and seven backend principles are the plan for this winter | |
 | **Next · 2027** | 🚀 Java and Spring Boot, the math tracks, and the first certificates | |
 
 <br /><br />
