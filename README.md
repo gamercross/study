@@ -1,3 +1,5 @@
+<p align="right"><b>English</b> · <a href="./README.ko.md" lang="ko">한국어</a></p>
+
 <div align="center">
   <img src="./assets/chronicle.svg" width="100%" alt="Study Chronicle" />
 
