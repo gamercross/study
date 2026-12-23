@@ -68,7 +68,7 @@ flowchart TB
 | 2023-1 | 🌱 First semester of the major — Python, the web and how computers work | |
 | 2023 Summer | 🧱 Intensive C · C++ course — data structures by hand | |
 | 2023-2 – 2025 | ⏸️ A break from major courses | |
-| 2026 | 🧭 Codyssey All-in-One and Native — [the chronicle](https://github.com/gamercross/codyssey)<br />In All-in-One, also using AI, I built a Docker workshop, a Python quiz game, a small NPU simulator and a one-page site — [what I learned from each, with evidence](https://gamercross.github.io/en/study/codyssey-allinone/) | |
+| 2026 | 🧭 Codyssey All-in-One and Native — [the chronicle](https://github.com/gamercross/codyssey)<br />In All-in-One, also using AI, I built a Docker workshop, a Python quiz game, a small NPU simulator and a one-page site — [what I learned from each](https://gamercross.github.io/en/study/codyssey-allinone/) | |
 | 2026-1 | 🗄️ How data is stored, moved and run — databases, networks, embedded | |
 | 2026-2 | ☁️ The ground code runs on — C++, Linux, AWS and software engineering with AI | |
 | **Now · Winter 2026** | 🧩 The Codyssey main course is under way. Discrete math and seven backend principles are the plan for this winter | |
