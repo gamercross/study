@@ -27,7 +27,7 @@
 | 2026-1 | Database Construction (데이터베이스구축) | 🗄️ Relational model, SQL, normalization and transactions on Oracle | Camper-van rental web app (team) — my part: screens, first Flask skeleton, merges | [notes](https://github.com/gamercross/major-notes/blob/main/2026-1/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4%EA%B5%AC%EC%B6%95.md) |
 | 2026-1 | Computer Networks (컴퓨터네트워크) | 📡 OSI layers, subnetting and router setup — theory plus simulator labs | Router topologies built in two network simulators | [notes](https://github.com/gamercross/major-notes/blob/main/2026-1/%EC%BB%B4%ED%93%A8%ED%84%B0%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC.md) |
 | 2026-1 | Embedded Systems (임베디드시스템) | 🔌 Microcomputers, interrupts and a real-time OS on Arduino | A binary counter and a rock-paper-scissors game on Arduino | [notes](https://github.com/gamercross/major-notes/blob/main/2026-1/%EC%9E%84%EB%B2%A0%EB%94%94%EB%93%9C%EC%8B%9C%EC%8A%A4%ED%85%9C.md) |
-| 2026-2 | Object-Oriented Programming (객체지향프로그래밍) | 🧩 C++ classes, operator overloading, inheritance, virtual functions | Textbook examples typed and run, chapter by chapter | [notes](https://github.com/gamercross/major-notes/blob/main/2026-2/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D.md) |
+| 2026-2 | Object-Oriented Programming (객체지향프로그래밍) | 🧩 C++ classes, operator overloading, inheritance, virtual functions | Textbook examples typed by hand, chapter by chapter | [notes](https://github.com/gamercross/major-notes/blob/main/2026-2/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D.md) |
 | 2026-2 | AI Computer OS Lab (AI컴퓨터운영체제실습) | 🐧 Linux on WSL — commands, permissions, processes, containers | A talk on the server setup of my own service | [notes](https://github.com/gamercross/major-notes/blob/main/2026-2/AI%EC%BB%B4%ED%93%A8%ED%84%B0%EC%9A%B4%EC%98%81%EC%B2%B4%EC%A0%9C%EC%8B%A4%EC%8A%B5.md) |
 | 2026-2 | Cloud Computing (클라우드 컴퓨팅) | ☁️ Deploying servers, a database, storage and a website on AWS — then cleaning up | A deploy pipeline as code and a first deploy of a demo site (team) | [notes](https://github.com/gamercross/major-notes/blob/main/2026-2/%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%BB%B4%ED%93%A8%ED%8C%85.md) |
 | 2026-2 | Software Engineering in the AI Era (AI 시대 소프트웨어 공학) | 🤖 One full loop of building software with AI — requirements to operations | MiniMall (team) — AI use policy, security lab, agile sprint plan | [notes](https://github.com/gamercross/major-notes/blob/main/2026-2/AI%EC%8B%9C%EB%8C%80%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EA%B3%B5%ED%95%99.md) |
@@ -43,7 +43,7 @@
 
 ```mermaid
 flowchart TB
-  A["University classes<br/>database · cloud · Java"] --> C["One course<br/>backend, four stages"]
+  A["University classes<br/>database · cloud · Java (planned)"] --> C["One course<br/>backend, four stages"]
   B["Codyssey All-in-One<br/>hands-on missions"] --> C
   C --> D["A running service<br/>I can explain"]
 ```
